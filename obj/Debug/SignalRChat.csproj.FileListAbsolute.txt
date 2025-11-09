@@ -1,0 +1,16 @@
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\SignalRChat.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\SignalRChat.pdb
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.Core.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.Owin.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.SystemWeb.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.Owin.Host.SystemWeb.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.Web.Infrastructure.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Newtonsoft.Json.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Owin.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.Core.xml
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.Owin.xml
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.AspNet.SignalR.SystemWeb.xml
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Microsoft.Owin.Host.SystemWeb.xml
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\bin\Newtonsoft.Json.xml
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\obj\Debug\SignalRChat.dll
+H:\DOTNET_PROJECTS\SignalRChatRoom\SignalRChatRoom\SignalRChat\obj\Debug\SignalRChat.pdb
